@@ -1,0 +1,5 @@
+Model,MAE_MW,RMSE_MW,R2,MAPE_percent
+Last-hour baseline,1032,1321,0.953,3.36
+Same hour previous day baseline,2300,3134,0.738,7.32
+LSTM,660,889,0.979,2.03
+GRU,446,585,0.991,1.41

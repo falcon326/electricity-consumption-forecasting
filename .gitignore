@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Data and downloaded artifacts
+data/
+*.csv
+!results/metrics.csv
+*.zip
+
+# Model files
+*.h5
+*.keras
+*.weights.h5
+saved_model/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+kaggle.json
