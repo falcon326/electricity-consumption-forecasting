@@ -62,7 +62,7 @@ electricity-consumption-forecasting/
 ├── requirements.txt
 ├── .gitignore
 ├── notebooks/
-│   └── electricity_consumption_forecasting.ipynb
+│   └── elektrik_tuketim_tahmini_LSTM_GRU.ipynb
 ├── results/
 │   ├── metrics.csv
 │   └── figures/
@@ -102,7 +102,7 @@ The notebook records the dataset acquisition, preprocessing, model definitions, 
 
 ## Author
 
-**[Your Name]**  
+**Vildan YILMAZER**  
 Electrical and Electronics Engineering | Deep Learning | Time-Series Forecasting
 
-Add your preferred GitHub/LinkedIn profile links here.
+www.linkedin.com/in/vildan-yilmazer-263b52306
